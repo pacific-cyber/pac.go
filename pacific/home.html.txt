@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>shaaaaa</title><style>
+		body{background-color: darkslategray;
+			font-family: arial,sans-serif;
+			text align-content: center;
+
+		}
+		img{border-radius: 15px;
+			width: 250px;
+
+		}
+		a{
+			back groung color: navy;
+			color: white;
+			padding: 10px 20px;
+			text text-decoration: none;
+			border-radius: 5px;
+
+
+
+		}
+	</style>
+	
+	
+</head>
+<body>
+	<h1>singizwayezu pacifique</h1>
+	<h2>my photo</h2>
+	<img src="mypic.jpeg">
+	<p>my favorite song</p>
+	<a href="https://www.youtube.com/watch?v=yg8116aeD7E&list=RDyg8116aeD7E&start_radio=1&pp=ygUSdW4gcG9jbyBsb2NvIGNob2lyoAcB0gcJCToLAYcqIYzv">
+		listen to my favorite song
+	</a>
+	<br><br>
+	<a href="index.html">
+		back home
+	</a>
+
+
+</body>
+</html>

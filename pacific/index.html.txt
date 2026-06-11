@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>pacific's info</title>
+	<style>
+	body{background-color: darkgray;
+	}
+	h1{text-align: center;
+
+	}
+	p{size: 20px;
+
+	}
+
+
+
+
+
+	
+</style>
+
+</head>
+
+<body> 
+	<h1>more about me</h1>
+	my name is SINGIZWAYEZU PACIFIQUE I HAVE MORE INTENTIONS WHICH CAN NOT BE EXPRESSED IN WORDS
+	<h2>about my goals</h2>
+	<p>study finance and entrepreneurship in germany</p>
+	<h2>future plans</h2>
+	<p>to be a succesful entrepreneur and build innovative world</p>
+	<h2>projects</h2>
+	<p>f1 bet and sun predict ai</p>
+	<a href="home.html">clickhere</a>
+
+</body>
+</html>
